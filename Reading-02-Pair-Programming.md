@@ -1,4 +1,4 @@
-                                                   Pair programming
+                                           Pair programming
 ----------------------------------------------------------------------------------------------------------------------------
 
 Why is it important? What is it? How do we do it? 
