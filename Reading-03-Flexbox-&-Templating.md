@@ -2,6 +2,14 @@
                                                 Flex
 --------------------------------------------------------------------------------------------------------------------------
 
+Very important this will help center all of your text. Just dump this in your file and makes sure to add the class id as centeredwords 
+ .centeredWords {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
 Better way to align things???? WHAT WHY DIDNT WE KNOW THIS???
 
 this defines a flex container it can be inline or block and it affects all of its children. 
